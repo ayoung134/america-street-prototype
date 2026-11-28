@@ -10,22 +10,37 @@ navbarToggle.addEventListener('click', () => {
     navbarMenu.classList.toggle('active');
 });
 
+
 document.addEventListener("DOMContentLoaded", function () {
     const navbar = document.querySelector(".navbar");
+    const menu = document.querySelector(".navbar-menu");
+
+    if (!navbar || !menu) return;
+
     let lastScrollTop = 0;
 
     window.addEventListener("scroll", function () {
         const currentScroll = window.pageYOffset;
 
+        // Keep navbar visible while hamburger menu is open
+        if (menu.classList.contains("active")) {
+            navbar.classList.remove("navbar-hidden");
+            lastScrollTop = currentScroll;
+            return;
+        }
+
+        // Hide navbar when scrolling down
         if (currentScroll > lastScrollTop && currentScroll > 175) {
             navbar.classList.add("navbar-hidden");
         } else {
+            // Show navbar when scrolling up
             navbar.classList.remove("navbar-hidden");
         }
 
         lastScrollTop = Math.max(currentScroll, 0);
-    });
+    }, { passive: true });
 });
+
 
 // End navbar
 
