@@ -117,15 +117,11 @@ body {
 
     /* Keep navigation fixed above the page */
     .navbar {
-        position: fixed;
+        position: sticky;
         top: 0;
         left: 0;
         width: 100%;
         z-index: 1000;
-        height: 90px;
-        min-height: 90px;
-        padding-top: 0;
-        padding-bottom: 0;
     }
 
     /* Mobile menu overlay */
