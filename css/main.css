@@ -1305,6 +1305,246 @@ body {
 
 
 
+/* =================================
+   ADVENT EVENTS SECTION
+================================= */
+
+.advent-section {
+    background-color: #1b1c46;
+    color: #ffffff;
+    padding: 80px 40px;
+}
+
+.advent-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* Section heading */
+.advent-section h2 {
+    text-align: left;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-style: italic
+}
+
+/* Introductory text */
+.advent-intro {
+    max-width: 850px;
+    margin: 0 0 45px 0;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* Events list */
+.advent-events {
+    display: flex;
+    flex-direction: column;
+    max-width: 850px;
+    margin: 0;
+}
+
+
+/* Individual event */
+.advent-event {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Date on left */
+.advent-date {
+    min-width: 75px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.advent-date span {
+    display: block;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.advent-date strong {
+    display: block;
+    font-size: 2.5rem;
+}
+
+/* Event information */
+.advent-event-info {
+    flex: 1;
+    font-family: 'aktiv-grotesk', sans;
+}
+
+.advent-event-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.advent-event-info p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 4px 0;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+    .advent-section {
+        padding: 55px 0;
+    }
+
+    .advent-container {
+        width: 90%;
+    }
+
+    .advent-section h2 {
+    font-size: 1.9rem;
+    text-align: left;
+}
+
+    .advent-intro {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+
+    .advent-event {
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .advent-date {
+        min-width: 60px;
+    }
+
+    .advent-date strong {
+        font-size: 2rem;
+    }
+
+    .advent-event-info h3 {
+        font-size: 1.1rem;
+    }
+
+    .advent-event-info p {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* =================================
+   ADVENT TWO-COLUMN LAYOUT
+================================= */
+
+.advent-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Events on the left */
+.advent-events {
+    display: flex;
+    flex-direction: column;
+    flex: 1.3;
+    max-width: 700px;
+    margin: 0;
+}
+
+/* Wreath image on the right */
+.advent-wreath {
+    flex: 0.9;
+    max-width: 400px;
+    align-self: start;
+    margin-top: 0;
+}
+
+.advent-wreath img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+    .advent-layout {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .advent-events {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .advent-wreath {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
+
+/* Make Advent section full width */
+.advent-section {
+    width: 100%;
+    max-width: none !important;
+    box-sizing: border-box;
+    padding: 80px 5%;
+}
+
+.advent-container {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 auto;
+}
+
+.advent-layout {
+    width: 100%;
+    max-width: none;
+}
+
+.advent-events {
+    width: 100%;
+    max-width: none !important;
+}
+
+/* Advent events - two column layout */
+.advent-section .advent-events {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 25px 40px;
+    width: 100%;
+    max-width: none;
+}
+
+.advent-section .advent-event {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .advent-section .advent-events {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+
+
 /* America Team */
 
 /* =================================
