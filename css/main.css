@@ -175,10 +175,17 @@ body {
 
     /* Keep hamburger/X above the menu overlay */
     .navbar-toggle {
-        display: block;
+        /* display: block;
         position: relative;
         z-index: 1003;
-        background: transparent;
+        background: transparent; */
+        display: block;
+    position: fixed;
+    top: 30px;
+    right: 24px;
+    z-index: 1100;
+    background: transparent;
+    border: none;
     }
 
     /* Hamburger-to-X animation */
