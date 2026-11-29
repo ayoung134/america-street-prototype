@@ -113,9 +113,10 @@ body {
 
 
 
+
 @media (max-width: 768px) {
 
-    /* Keep navigation fixed above the page */
+    /* Keep navigation in the page layout */
     .navbar {
         position: sticky;
         top: 0;
@@ -174,31 +175,33 @@ body {
     }
 
     /* Keep hamburger/X above the menu overlay */
-    .navbar-toggle {
-        /* display: block;
-        position: relative;
-        z-index: 1003;
-        background: transparent; */
+    .navbar-container .navbar-toggle {
         display: block;
-    position: fixed;
-    top: 30px;
-    right: 24px;
-    z-index: 1100;
-    background: transparent;
-    border: none;
+        position: fixed;
+        top: 30px;
+        right: 24px;
+        z-index: 1100 !important;
+        background: transparent;
+        border: none;
+        cursor: pointer;
     }
 
     /* Hamburger-to-X animation */
-    .navbar-toggle.active .bar:nth-child(2) {
+    .navbar-container .navbar-toggle.active .bar:nth-child(2) {
         opacity: 0;
     }
 
-    .navbar-toggle.active .bar:nth-child(1) {
+    .navbar-container .navbar-toggle.active .bar:nth-child(1) {
         transform: translateY(8px) rotate(45deg);
     }
 
-    .navbar-toggle.active .bar:nth-child(3) {
+    .navbar-container .navbar-toggle.active .bar:nth-child(3) {
         transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* Keep hamburger/X lines white */
+    .navbar-container .navbar-toggle .bar {
+        background-color: #ffffff;
     }
 }
 
