@@ -173,6 +173,12 @@ body {
         font-size: 1.1rem;
         line-height: 1.5;
     }
+    .navbar-menu li a:active{
+        color:#5e9094
+    }
+    .navbar-menu li a:hover{
+        color: #ffffff00;
+    }
 
     /* Keep hamburger/X above the menu overlay */
     .navbar-container .navbar-toggle {
